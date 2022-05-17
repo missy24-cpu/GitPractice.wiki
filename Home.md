@@ -7,4 +7,4 @@ This a note that I have cloned the repository.
 
 Taylor Alison Swift (born December 13, 1989) is an American singer-songwriter. Her discography spans multiple genres, and her narrative songwriting—often inspired by her personal life—has received critical praise and widespread media coverage. 
 
-https://66.media.tumblr.com/b14bb0c36fda6f610e2663841bbe14ba/tumblr_ndx7nkKZ1r1qepnhso1_1280.jpg
+![taylorswift](https://66.media.tumblr.com/b14bb0c36fda6f610e2663841bbe14ba/tumblr_ndx7nkKZ1r1qepnhso1_1280.jpg)
